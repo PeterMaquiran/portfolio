@@ -35,6 +35,10 @@
         { "name": "REST", "level": 100 },
         { "name": "WebSockets", "level": 80 },
         { "name": "Docker", "level": 95 },
+        { "name": "Kubernetes", "level": 80 },
+        { "name": "Terraform", "level": 80 },
+        { "name": "Ansible", "level": 75 },
+        { "name": "AWS", "level": 75 },
         { "name": "Swarm", "level": 80 },
         { "name": "Self hosted Gitea", "level": 90 },
         { "name": "Self hosted Drone CI", "level": 90 },
@@ -200,7 +204,7 @@
   "hero": {
     "name": "PETER MAQUIRAN.",
     "tagline": "Building Systems for Resilience and Performance.",
-    "description": "Platform and reliability engineer with 9+ years in production systems. I design and operate architecture, observability, and security controls — the work behind solutions architecture, platform architecture, site reliability, and security."
+    "description": "Senior Software Developer | Infrastructure Engineer | Team Advisor Platform and reliability engineer building and running production systems. Focused on architecture, observability, and security controls—turning complex designs into resilient, observable services."
   },
   "certificates": [
     {
@@ -270,10 +274,13 @@
   "observabilitySection": {
     "showMore": "Show More",
     "showLess": "Show Less",
-    "platform": "Platform",
-    "reliability": "Reliability",
+    "platform": "Infrastructure",
+    "reliability": "Observability",
     "security": "Security",
-    "applications": "Applications"
+    "applications": "Software Development",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "others": "Other"
   },
   "liveVisitors": {
     "checking": "Checking who is here…",

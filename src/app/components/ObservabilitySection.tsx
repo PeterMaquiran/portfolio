@@ -32,6 +32,9 @@ interface ObservabilitySectionProps {
     reliability: string
     security: string
     applications: string
+    frontend: string
+    backend: string
+    others: string
   }
 }
 
@@ -64,6 +67,26 @@ export const ObservabilitySection: React.FC<ObservabilitySectionProps> = ({ labe
 
             <div className="flex flex-col gap-3">
               <StackItem
+                name="Kubernetes"
+                iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg"
+              />
+
+              <StackItem
+                name="Terraform"
+                iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg"
+              />
+
+              <StackItem
+                name="Ansible"
+                iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg"
+              />
+
+              <StackItem
+                name="AWS"
+                iconSrc="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/aws.svg"
+              />
+
+              <StackItem
                 name="Docker"
                 iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
               />
@@ -71,23 +94,6 @@ export const ObservabilitySection: React.FC<ObservabilitySectionProps> = ({ labe
               <StackItem
                 name="Linux"
                 iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"
-              />
-
-              <StackItem
-                name="Nginx"
-                iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg"
-              />
-
-              <StackItem
-                name="Gitea"
-                iconSrc="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/gitea.svg"
-              />
-
-              <StackItem name="Drone CI" iconSrc="/drone-ci.svg" />
-
-              <StackItem
-                name="MinIO S3"
-                iconSrc="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/minio.svg"
               />
             </div>
           </div>
@@ -167,26 +173,92 @@ export const ObservabilitySection: React.FC<ObservabilitySectionProps> = ({ labe
             </div>
           </div>
 
-          {/* Full width: Other. Always mounted so a static HTML fetch includes it; the toggle only clips it. */}
-          <div className="md:col-span-3">
+          <div className="md:col-span-3 border-t border-border-subtle pt-8">
             <div
               id="observability-other"
               className={`grid transition-[grid-template-rows] duration-300 ease-out ${
                 showMore ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'
               }`}
             >
-              <div className="min-h-0 overflow-hidden">
-                <h3 className="mb-5 text-lg font-medium text-fg">{labels.applications}</h3>
+              <div className="min-h-0 space-y-8 overflow-hidden">
+                <h3 className="text-lg font-medium text-fg">{labels.applications}</h3>
 
-                <div className="flex flex-wrap gap-3">
+                <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+                  <div>
+                    <h4 className="mb-5 text-base font-medium text-fg">{labels.frontend}</h4>
+                    <div className="flex flex-col gap-3">
+                      <StackItem
+                        name="Flutter"
+                        iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg"
+                      />
+
+                      <StackItem
+                        name="React"
+                        iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+                      />
+
+                      <StackItem
+                        name="Vue"
+                        iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg"
+                      />
+
+                      <StackItem
+                        name="Tailwind"
+                        iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg"
+                      />
+                    </div>
+                  </div>
+
+                  <div>
+                    <h4 className="mb-5 text-base font-medium text-fg">{labels.backend}</h4>
+                    <div className="flex flex-col gap-3">
+                      <StackItem
+                        name="NestJS"
+                        iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg"
+                      />
+
+                      <StackItem
+                        name="Python"
+                        iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+                      />
+
+                      <StackItem
+                        name="Redis"
+                        iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg"
+                      />
+
+                      <StackItem
+                        name="RabbitMQ"
+                        iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg"
+                      />
+
+                      <StackItem
+                        name="Socket.io"
+                        iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg"
+                      />
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <h4 className="mb-5 text-base font-medium text-fg">{labels.others}</h4>
+
+                  <div className="flex flex-wrap gap-3">
                   <StackItem
-                    name="NestJS"
-                    iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg"
+                    name="Nginx"
+                    iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg"
                   />
 
                   <StackItem
-                    name="Python"
-                    iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+                    name="Gitea"
+                    iconSrc="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/gitea.svg"
+                  />
+
+                  <StackItem name="Drone CI" iconSrc="/drone-ci.svg" />
+
+                  <StackItem
+                    name="MinIO S3"
+                    iconSrc="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/minio.svg"
                   />
 
                   <StackItem
@@ -195,49 +267,14 @@ export const ObservabilitySection: React.FC<ObservabilitySectionProps> = ({ labe
                   />
 
                   <StackItem
-                    name="Redis"
-                    iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg"
-                  />
-
-                  <StackItem
-                    name="RabbitMQ"
-                    iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg"
-                  />
-
-                  <StackItem
                     name="MongoDB"
                     iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
                   />
 
                   <StackItem
-                    name="React"
-                    iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
-                  />
-
-                  <StackItem
-                    name="Vue"
-                    iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg"
-                  />
-
-                  <StackItem
-                    name="Flutter"
-                    iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg"
-                  />
-
-                  <StackItem
-                    name="Tailwind"
-                    iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg"
-                  />
-
-                  <StackItem
-                    name="Socket.io"
-                    iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg"
-                  />
-
-                  <StackItem
                     name="TUS Upload"
                     iconSrc="/tus.png"
-                    className="bg-white rounded-full"
+                    className="rounded-full bg-white"
                   />
 
                   <StackItem name="Playwright" iconSrc="/playwright-logo.svg" />
@@ -246,10 +283,7 @@ export const ObservabilitySection: React.FC<ObservabilitySectionProps> = ({ labe
                     name="Firebase"
                     iconSrc="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/firebase.svg"
                   />
-                  {/* <StackItem
-                    name="ESP32"
-                    iconSrc="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/espressif.svg"
-                  /> */}
+                  </div>
                 </div>
               </div>
             </div>

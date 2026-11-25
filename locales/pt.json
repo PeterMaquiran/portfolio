@@ -126,8 +126,8 @@
   ],
   "hero": {
     "name": "PETER MAQUIRAN.",
-    "tagline": "A Construir Sistemas para Resiliência e Performance.",
-    "description": "Engenheiro de plataforma e fiabilidade com mais de 9 anos em sistemas de produção. Desenho e opero arquitetura, observabilidade e controlos de segurança — o trabalho de arquitetura de soluções, arquitetura de plataforma, fiabilidade e segurança."
+    "tagline": "Desenvolvedor de Software Sénior · Engenharia de Infraestrutura · Consultoria de Equipa.",
+    "description": "Mais de 9 anos em sistemas de produção. Desenvolvo software, opero infraestrutura com Terraform, Ansible, Kubernetes e AWS, e oriento equipas em arquitetura, observabilidade e segurança."
   },
   "certificates": [
     {
@@ -197,10 +197,13 @@
   "observabilitySection": {
     "showMore": "Mostrar mais",
     "showLess": "Mostrar menos",
-    "platform": "Plataforma",
-    "reliability": "Fiabilidade",
+    "platform": "Infraestrutura",
+    "reliability": "Observabilidade",
     "security": "Segurança",
-    "applications": "Aplicações"
+    "applications": "Desenvolvimento de Software",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "others": "Outros"
   },
   "liveVisitors": {
     "checking": "A ver quem está aqui…",

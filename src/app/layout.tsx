@@ -32,16 +32,19 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://peter.tvone.ao'),
-  title: 'Peter Maquiran — Platform & Reliability Engineer',
+  title: 'Peter Maquiran — Senior Software Developer & Infrastructure Engineer',
   description:
-    'Platform and reliability engineer. Production architecture, observability, and security across fintech integrations and self-hosted infrastructure.',
+    'Senior software developer and infrastructure engineer. Terraform, Ansible, Kubernetes, AWS, and production architecture, observability, and security.',
   keywords: [
     'Peter Maquiran',
-    'Platform Engineer',
+    'Senior Software Developer',
+    'Infrastructure Engineer',
+    'Team Advisor',
     'Solutions Architect',
-    'Platform Architect',
-    'Site Reliability Engineer',
-    'Reliability',
+    'Terraform',
+    'Ansible',
+    'Kubernetes',
+    'AWS',
     'Observability',
     'Security',
     'Docker',
@@ -60,9 +63,9 @@ export const metadata: Metadata = {
     apple: '/peter-portrait.jpg', // Optional: separate PNG for iOS home screen
   },
   openGraph: {
-    title: 'Peter Maquiran — Platform & Reliability Engineer',
+    title: 'Peter Maquiran — Senior Software Developer & Infrastructure Engineer',
     description:
-      'Platform and reliability engineer. Production architecture, observability, and security across fintech integrations and self-hosted infrastructure.',
+      'Senior software developer and infrastructure engineer. Terraform, Ansible, Kubernetes, AWS, and production architecture, observability, and security.',
     url: 'https://peter.tvone.ao',
     siteName: 'Peter Maquiran',
     locale: 'en_US',
@@ -81,7 +84,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Peter Maquiran',
     description:
-      'Platform and reliability engineer focused on architecture, observability, and security.',
+      'Senior software developer and infrastructure engineer focused on architecture, observability, and security.',
     creator: '@PeterMaquiran',
     // Add PNG image for Twitter card
     images: ['/peter-portrait.jpg'],

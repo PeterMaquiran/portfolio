@@ -1,15 +1,18 @@
 # Peter Maquiran
 
-> Platform and reliability engineer with 9+ years in production systems. Designs and operates architecture, observability, and security controls — the work behind solutions architecture, platform architecture, site reliability, and security. Tagline: Building Systems for Resilience and Performance.
+> Senior software developer and infrastructure engineer with 9+ years in production systems. Builds software, runs infrastructure with Terraform, Ansible, Kubernetes, and AWS, and advises teams on architecture, observability, and security. Tagline on site: Building Systems for Resilience and Performance. Roles emphasized: Senior Software Developer, Infrastructure Engineering, Team Advisor.
 
-Canonical site: https://peter.tvone.ao. This file is the plain-text version of that single-page portfolio. The homepage collapses application tools behind "Show More"; those tools are included below. Visitors whose browser language is Portuguese receive the same facts in Portuguese. Pages under /admin and /playground are private tools and are not part of this portfolio.
+Canonical site: https://peter.tvone.ao. This file is the plain-text version of that single-page portfolio. The skills card shows Infrastructure, Observability, and Security by default; Software Development (Frontend, Backend, and Other tools) appears after "Show More". Visitors whose browser language is Portuguese receive the same facts in Portuguese. Pages under /admin and /playground are private tools and are not part of this portfolio.
 
 Stack shown on the page:
 
-- Platform: Docker, Linux, Nginx, Gitea, Drone CI, MinIO S3
-- Reliability: Prometheus, Zipkin, Loki, Grafana, Grafana Alloy, Uptime Kuma
-- Security: Keycloak, Vault, WireGuard, NetBird, Cloudflare
-- Applications: NestJS, Python, PostgreSQL, Redis, RabbitMQ, MongoDB, React, Vue, Flutter, Tailwind, Socket.io, TUS Upload, Playwright, Firebase
+- Infrastructure (visible): Kubernetes, Terraform, Ansible, AWS, Docker, Linux
+- Observability (visible): Prometheus, Zipkin, Loki, Grafana, Grafana Alloy, Uptime Kuma
+- Security (visible): Keycloak, Vault, WireGuard, NetBird, Cloudflare
+- Software Development (behind Show More):
+  - Frontend: Flutter, React, Vue, Tailwind
+  - Backend: NestJS, Python, Redis, RabbitMQ, Socket.io
+  - Other: Nginx, Gitea, Drone CI, MinIO S3, PostgreSQL, MongoDB, TUS Upload, Playwright, Firebase
 
 Also used across the work: TypeScript, Angular, Ionic, Capacitor, Node.js, HTML, CSS, Three.js, RxJS, Zod, OpenTelemetry, Sentry, REST, WebSockets, Docker Swarm, Android, and iOS.
 
@@ -17,14 +20,15 @@ Also used across the work: TypeScript, Angular, Ionic, Capacitor, Node.js, HTML,
 
 - [Portfolio](https://peter.tvone.ao): full page
 - [About](https://peter.tvone.ao/#about): introduction
+- [Skills stack](https://peter.tvone.ao/#observability): infrastructure, observability, security, and expandable software development
 - [Projects](https://peter.tvone.ao/#projects): selected work
 - [Experience](https://peter.tvone.ao/#experience): career history
 - [Certificates](https://peter.tvone.ao/#certificates): credentials shown on the page
 
 ## Projects
 
-- [Self-Hosted DevOps Stack](https://grafana.tvone.ao/?orgId=1&from=now-6h&to=now&timezone=browser): Production platform: Docker Swarm, Nginx with TLS via Certbot, a private registry and Git server, Drone CI, and one pipeline for metrics, logs, and traces. Stack: Docker, Grafana, Drone CI, Gitea.
-- [ZenTrace](https://www.npmjs.com/package/zentrace): TypeScript tracing library for production debugging. It records which functions ran, how the async flow moved, and the logs and HTTP calls on each step, in a Chrome DevTools panel. Trace class methods with @trace() and plain functions with traceFn(). Stack: TypeScript, Chrome DevTools, Zipkin, Loki.
+- [Self-Hosted DevOps Stack](https://grafana.tvone.ao/?orgId=1&from=now-6h&to=now&timezone=browser): Production platform I operate: Docker Swarm, Nginx with TLS via Certbot, a private registry and Git server, Drone CI, and one pipeline for metrics, logs, and traces. Stack: Docker, Grafana, Drone CI, Gitea.
+- [ZenTrace](https://www.npmjs.com/package/zentrace): TypeScript tracing library for production debugging. It records which functions ran, how the async flow moved, and the logs and HTTP calls on each step, then shows that path in Chrome DevTools. Stack: TypeScript, Chrome DevTools, Zipkin, Loki.
 - [TVOne News Portal](https://tvone.ao/): News platform on NestJS and Next.js. Redis caches article delivery. RabbitMQ carries publish and notification work off the request path. Stack: NestJS, Next.js, Redis, RabbitMQ.
 - [Holistic Life Organizer](https://github.com/PeterMaquiran/orga1): Personal platform with Keycloak for sign-in, a NestJS API, PostgreSQL for state, and a Flutter client for habits, scheduling, and an organic garden planner. Stack: Keycloak, NestJS, PostgreSQL, Flutter.
 - [E-Commerce Platform](https://github.com/PeterMaquiran/AWS-Examples): Storefront with secure payments, real-time order processing, and infrastructure aimed at staying available under load. Stack: Nuxt.js, Laravel, MySQL.

@@ -170,6 +170,11 @@ export const ObservabilitySection: React.FC<ObservabilitySectionProps> = ({ labe
                 name="Cloudflare"
                 iconSrc="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/cloudflare.svg"
               />
+
+              <StackItem
+                name="Defensive Networking"
+                iconSrc="/defensive-networking.svg"
+              />
             </div>
           </div>
 
@@ -283,6 +288,8 @@ export const ObservabilitySection: React.FC<ObservabilitySectionProps> = ({ labe
                     name="Firebase"
                     iconSrc="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/firebase.svg"
                   />
+
+                  <StackItem name="Restic" iconSrc="/restic.jpg" />
                   </div>
                 </div>
               </div>

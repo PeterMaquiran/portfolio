@@ -1,60 +1,47 @@
 # Peter Maquiran
 
-> Senior software developer and infrastructure engineer with 9+ years in production systems. Builds software, runs infrastructure with Terraform, Ansible, Kubernetes, and AWS, and advises teams on architecture, observability, and security. Tagline on site: Building Systems for Resilience and Performance. Roles emphasized: Senior Software Developer, Infrastructure Engineering, Team Advisor.
+https://peter.tvone.ao
 
-Canonical site: https://peter.tvone.ao. This file is the plain-text version of that single-page portfolio. The skills card shows Infrastructure, Observability, and Security by default; Software Development (Frontend, Backend, and Other tools) appears after "Show More". Visitors whose browser language is Portuguese receive the same facts in Portuguese. Pages under /admin and /playground are private tools and are not part of this portfolio.
+Senior software developer, infrastructure engineer, and team advisor. Nine-plus years building and operating production systems. Focus: architecture, observability, security, and infrastructure as code.
 
-Stack shown on the page:
+## Skills
 
-- Infrastructure (visible): Kubernetes, Terraform, Ansible, AWS, Docker, Linux
-- Observability (visible): Prometheus, Zipkin, Loki, Grafana, Grafana Alloy, Uptime Kuma
-- Security (visible): Keycloak, Vault, WireGuard, NetBird, Cloudflare
-- Software Development (behind Show More):
-  - Frontend: Flutter, React, Vue, Tailwind
-  - Backend: NestJS, Python, Redis, RabbitMQ, Socket.io
-  - Other: Nginx, Gitea, Drone CI, MinIO S3, PostgreSQL, MongoDB, TUS Upload, Playwright, Firebase
+Infrastructure: Kubernetes, Terraform, Ansible, AWS, Docker, Linux, Nginx, Gitea, Drone CI, MinIO, Docker Swarm
 
-Also used across the work: TypeScript, Angular, Ionic, Capacitor, Node.js, HTML, CSS, Three.js, RxJS, Zod, OpenTelemetry, Sentry, REST, WebSockets, Docker Swarm, Android, and iOS.
+Observability: Prometheus, Grafana, Loki, Zipkin, Grafana Alloy, Uptime Kuma, OpenTelemetry
 
-## Site
+Security: Keycloak, Vault, WireGuard, NetBird, Cloudflare
 
-- [Portfolio](https://peter.tvone.ao): full page
-- [About](https://peter.tvone.ao/#about): introduction
-- [Skills stack](https://peter.tvone.ao/#observability): infrastructure, observability, security, and expandable software development
-- [Projects](https://peter.tvone.ao/#projects): selected work
-- [Experience](https://peter.tvone.ao/#experience): career history
-- [Certificates](https://peter.tvone.ao/#certificates): credentials shown on the page
+Backend: NestJS, Node.js, Python, PostgreSQL, MongoDB, Redis, RabbitMQ, REST, WebSockets, Socket.io
+
+Frontend & mobile: React, Vue, Angular, Flutter, TypeScript, Tailwind, Ionic, Capacitor, Next.js
+
+Also: TypeScript, HTML/CSS, Three.js, RxJS, Zod, Sentry, Playwright, Firebase, TUS, Android/iOS
 
 ## Projects
 
-- [Self-Hosted DevOps Stack](https://grafana.tvone.ao/?orgId=1&from=now-6h&to=now&timezone=browser): Production platform I operate: Docker Swarm, Nginx with TLS via Certbot, a private registry and Git server, Drone CI, and one pipeline for metrics, logs, and traces. Stack: Docker, Grafana, Drone CI, Gitea.
-- [ZenTrace](https://www.npmjs.com/package/zentrace): TypeScript tracing library for production debugging. It records which functions ran, how the async flow moved, and the logs and HTTP calls on each step, then shows that path in Chrome DevTools. Stack: TypeScript, Chrome DevTools, Zipkin, Loki.
-- [TVOne News Portal](https://tvone.ao/): News platform on NestJS and Next.js. Redis caches article delivery. RabbitMQ carries publish and notification work off the request path. Stack: NestJS, Next.js, Redis, RabbitMQ.
-- [Holistic Life Organizer](https://github.com/PeterMaquiran/orga1): Personal platform with Keycloak for sign-in, a NestJS API, PostgreSQL for state, and a Flutter client for habits, scheduling, and an organic garden planner. Stack: Keycloak, NestJS, PostgreSQL, Flutter.
-- [E-Commerce Platform](https://github.com/PeterMaquiran/AWS-Examples): Storefront with secure payments, real-time order processing, and infrastructure aimed at staying available under load. Stack: Nuxt.js, Laravel, MySQL.
-- [Reactive Portfolio Website](https://peter.tvone.ao): This site. Next.js in English and Portuguese, with live visitor presence over Socket.io. Stack: Next.js, Tailwind, Three.js, Socket.io.
+- Self-Hosted DevOps Stack — Docker Swarm, Nginx, Gitea, Drone CI, metrics/logs/traces pipeline
+- ZenTrace — TypeScript production tracing library (npm); Zipkin, Loki, Chrome DevTools
+- TVOne News Portal — NestJS, Next.js, Redis, RabbitMQ
+- Holistic Life Organizer — Keycloak, NestJS, PostgreSQL, Flutter
+- E-Commerce / AWS examples — Nuxt.js, Laravel, MySQL
+- Portfolio site — Next.js, Tailwind, Socket.io
 
 ## Experience
 
-- [Equilibrium](https://peter.tvone.ao/#experience): Software Engineer, Jun 2020 — Present. Connected production platforms to logs, metrics, and tracing, with a stated 15% increase in system stability. EMIS-compliant payment flows, including automatic direct-debit subscriptions. Modules that generate and validate bank collection files (IDD pacs.003). Internal platform with institutional calendars, K2 workflows, and real-time messaging.
-- [Powercon](https://peter.tvone.ao/#experience): Software Engineer, Jan 2019 — Jun 2020. Distributed tracing and observability that cut critical failure resolution time by 40%. Background task processing in the interface. Responsive portals and inventory systems.
-- [Clínica Multiperfil](https://peter.tvone.ao/#experience): Backend Developer, Sep 2018 — Dec 2018. Scripts that filled internal hospital documentation.
-- [Theus](https://peter.tvone.ao/#experience): Frontend Developer, Jan 2017 — Mar 2018. E-commerce interface, light and dark themes, and a fast-loading page structure.
+Equilibrium, Software Engineer (Jun 2020 — present): observability and platform stability; EMIS payment flows and direct debit; bank file validation (IDD pacs.003); internal calendars, K2, real-time messaging.
 
-## Credentials
+Powercon, Software Engineer (2019 — 2020): distributed tracing, observability, background jobs, ops portals.
 
-- [AWS Certified Solutions Architect – Associate](https://peter.tvone.ao/#certificates): Amazon Web Services, exam SAA-C03, in progress. Preparing for secure, resilient, high-performing, and cost-optimized architectures on AWS.
-- [Certified Kubernetes Administrator](https://peter.tvone.ao/#certificates): The Linux Foundation, CKA, listed as next. Production Kubernetes administration.
-- [HashiCorp Certified: Terraform Associate](https://peter.tvone.ao/#certificates): HashiCorp, HCTA0-004, listed as next. Infrastructure as code with Terraform.
-- [AWS Certified CloudOps Engineer – Associate](https://peter.tvone.ao/#certificates): Amazon Web Services, SOA-C03, listed as next. Operating workloads on AWS.
+Earlier: backend automation (Clínica Multiperfil), e-commerce frontend (Theus).
 
-## Testimonials
+## Credentials (exam status)
 
-- [Eudes Inácio, Equilibrium](https://www.linkedin.com/in/eudes-in%C3%A1cio-8862a889/): "Peter brought production-grade observability to our stack. We caught issues before users did and shipped faster."
-- [Natanael de Sousa Neto, Equilibrium](https://www.linkedin.com/in/natanael-de-sousa-neto-133a65143/): "Our media uploads went from fragile to rock-solid, even on spotty networks. Huge win for our mobile users."
+- AWS Solutions Architect Associate (SAA-C03): exam prep complete, not yet certified
+- CKA, HashiCorp Terraform Associate, AWS CloudOps Associate: planned
 
 ## Contact
 
-- [GitHub](https://github.com/PeterMaquiran): PeterMaquiran
-- [LinkedIn](https://www.linkedin.com/in/petermaquiran/): petermaquiran
-- [WhatsApp](https://wa.me/244948432650): +244 948 432 650
+GitHub: https://github.com/PeterMaquiran
+LinkedIn: https://www.linkedin.com/in/petermaquiran/
+WhatsApp: +244 948 432 650

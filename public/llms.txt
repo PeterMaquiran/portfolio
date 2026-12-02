@@ -6,7 +6,7 @@ Senior software developer, infrastructure engineer, and team advisor. Nine-plus 
 
 ## Skills
 
-Infrastructure: Kubernetes, Terraform, Ansible, AWS, Docker, Linux, Nginx, Gitea, Drone CI, MinIO, Docker Swarm
+Infrastructure: Kubernetes, Terraform, Ansible, AWS, Docker, Linux, Nginx, Gitea, Drone CI, MinIO, Docker Swarm, Komodo
 
 Backups: Restic
 

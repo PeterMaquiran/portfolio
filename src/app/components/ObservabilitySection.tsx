@@ -12,9 +12,7 @@ interface StackItemProps {
 }
 
 const StackItem: React.FC<StackItemProps> = ({ name, iconSrc, children, className }) => (
-  <div
-    className="flex items-center gap-3 rounded-md border border-border-subtle bg-surface-chip px-5 py-3.5 text-sm font-medium text-fg-secondary transition-colors duration-200 hover:border-border-strong hover:bg-surface-hover md:backdrop-blur-sm"
-  >
+  <div className="flex items-center gap-3 rounded-md border border-border-subtle bg-surface-chip px-5 py-3.5 text-sm font-medium text-fg-secondary transition-colors duration-200 hover:border-border-strong hover:bg-surface-hover md:backdrop-blur-sm">
     {iconSrc ? (
       <img src={iconSrc} alt={`${name} logo`} className={`h-6 w-6 shrink-0 object-contain`} />
     ) : (
@@ -171,10 +169,7 @@ export const ObservabilitySection: React.FC<ObservabilitySectionProps> = ({ labe
                 iconSrc="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/cloudflare.svg"
               />
 
-              <StackItem
-                name="Defensive Networking"
-                iconSrc="/defensive-networking.svg"
-              />
+              <StackItem name="Defensive Networking" iconSrc="/defensive-networking.svg" />
             </div>
           </div>
 
@@ -249,47 +244,52 @@ export const ObservabilitySection: React.FC<ObservabilitySectionProps> = ({ labe
                   <h4 className="mb-5 text-base font-medium text-fg">{labels.others}</h4>
 
                   <div className="flex flex-wrap gap-3">
-                  <StackItem
-                    name="Nginx"
-                    iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg"
-                  />
+                    <StackItem
+                      name="Nginx"
+                      iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg"
+                    />
 
-                  <StackItem
-                    name="Gitea"
-                    iconSrc="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/gitea.svg"
-                  />
+                    <StackItem
+                      name="Gitea"
+                      iconSrc="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/gitea.svg"
+                    />
 
-                  <StackItem name="Drone CI" iconSrc="/drone-ci.svg" />
+                    <StackItem name="Drone CI" iconSrc="/drone-ci.svg" />
 
-                  <StackItem
-                    name="MinIO S3"
-                    iconSrc="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/minio.svg"
-                  />
+                    <StackItem
+                      name="MinIO S3"
+                      iconSrc="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/minio.svg"
+                    />
 
-                  <StackItem
-                    name="PostgreSQL"
-                    iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
-                  />
+                    <StackItem
+                      name="PostgreSQL"
+                      iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
+                    />
 
-                  <StackItem
-                    name="MongoDB"
-                    iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
-                  />
+                    <StackItem
+                      name="MongoDB"
+                      iconSrc="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
+                    />
 
-                  <StackItem
-                    name="TUS Upload"
-                    iconSrc="/tus.png"
-                    className="rounded-full bg-white"
-                  />
+                    <StackItem
+                      name="TUS Upload"
+                      iconSrc="/tus.png"
+                      className="rounded-full bg-white"
+                    />
 
-                  <StackItem name="Playwright" iconSrc="/playwright-logo.svg" />
+                    <StackItem name="Playwright" iconSrc="/playwright-logo.svg" />
 
-                  <StackItem
-                    name="Firebase"
-                    iconSrc="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/firebase.svg"
-                  />
+                    <StackItem
+                      name="Firebase"
+                      iconSrc="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/firebase.svg"
+                    />
 
-                  <StackItem name="Restic" iconSrc="/restic.jpg" />
+                    <StackItem
+                      name="Komodo"
+                      iconSrc="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/komodo.svg"
+                    />
+
+                    <StackItem name="Restic" iconSrc="/restic.jpg" />
                   </div>
                 </div>
               </div>
